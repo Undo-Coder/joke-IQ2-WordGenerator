@@ -24,7 +24,7 @@ After converting it to a js file, I added the audio code myself. (AI wasn't used
 
 jsファイルに変換した後、自分で音声のコードも後付けしました。（ここはai未使用）
 
-[!NOTE] 
+>[!NOTE] 
 >このプロジェクトは、完全に遊び目的で制作されたものです。
 >コードの可読性、保守性、再利用性は重視していません。
 >あまり真面目に受け取らないでください！
