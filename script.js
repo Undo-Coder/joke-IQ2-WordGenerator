@@ -181,7 +181,7 @@ init();
 function postToX() 
 {
     const resultText = outputText.textContent;  
-    const link = "https://example.com/result/123";
+    const link = "https://undo-coder.github.io/joke-IQ2-WordGenerator/";
     const url = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(resultText + "\n\n" +"IQ2言葉ジェネレーター："+link);
     window.open(url, "_blank");
 }
