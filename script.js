@@ -136,12 +136,12 @@ function Gen(
 function GenOutput() {
     let Output = Gen(
         Word_Library,
-        1,
+        randint(1,2),
         "",
         "",
         "",
         Adjective_Library,
-        randint(1,2),
+        randint(0,1),
         End_Library,
         randint(0, 1)
     );
