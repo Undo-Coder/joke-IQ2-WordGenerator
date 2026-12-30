@@ -5,6 +5,7 @@
 
 const outputText = document.getElementById("outputText");
 const generateBtn = document.getElementById("generateBtn");
+const IupdateLogs = document.getElementById("UpdateLogs");
 
 const dirPath = "temp";
 const mode = "sample";
@@ -13,6 +14,8 @@ const file = `${dirPath}/${mode}`;
 let Word_Library = [];
 let Adjective_Library = [];
 let End_Library = [];
+
+let UpdateLogs = [];
 
 //音読
 
@@ -64,6 +67,31 @@ async function loadLibrary(filename) {
         .filter(word => word !== "");
 }
 
+async function getUpdateLogs()
+{
+    const response = await fetch(`updateLog/log.txt`);
+
+    if (!response.ok) {
+        throw new Error(`読み込み失敗: updateLog`);
+    }
+    const text = await response.text();
+
+    return text
+        .split(/\r?\n/)
+        .map(word => word.trimEnd())
+}
+function SetUpdateLogs(list)
+{
+    Logs = "";
+
+    for (i = 0 ; i < list.length ; i++)
+    {
+        Logs = Logs + list[i] + "<br><br>"
+    }
+    IupdateLogs.innerHTML = Logs;
+}
+
+
 // ライブラリの初期化
 async function init() {
     try {
@@ -72,14 +100,18 @@ async function init() {
         [
             Word_Library,
             Adjective_Library,
-            End_Library
+            End_Library,
+            UpdateLogs
         ] = await Promise.all([
             loadLibrary("WordLib.txt"),
             loadLibrary("AdjectiveLib.txt"),
-            loadLibrary("EndLib.txt")
+            loadLibrary("EndLib.txt"),
+            getUpdateLogs()
         ]);
 
         generateBtn.disabled = false;
+
+        SetUpdateLogs(UpdateLogs);
 
     } catch (error) {
         console.error(error);
