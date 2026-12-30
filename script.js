@@ -86,7 +86,7 @@ function SetUpdateLogs(list)
 
     for (i = 0 ; i < list.length ; i++)
     {
-        Logs = Logs + list[i] + "<br><br>"
+        Logs = Logs + list[i] + "<br>"
     }
     IupdateLogs.innerHTML = Logs;
 }
