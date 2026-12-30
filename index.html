@@ -7,32 +7,41 @@
     <title>IQ2言葉ジェネレーター</title>
 </head>
 <body>
-    <div class="contents">
-        <div class="main">
-            <div class="title">IQ2言葉ジェネレーター</div>
-            <div class="output">
-                <div id="outputText">ここに生成された言葉が<br>表示されます</div>
-            </div>
-            <button class="generateBtn" id="generateBtn">生成</button>
-            <button class="PostToX" onclick="postToX()">Xにポスト</button>
+    <div class="main">
+        <div class="title">IQ2言葉ジェネレーター</div>
+        <div class="output">
+            <div id="outputText">ここに生成された言葉が<br>表示されます</div>
         </div>
+        <button class="generateBtn" id="generateBtn">生成</button>
+        <button class="PostToX" onclick="postToX()">Xにポスト</button>
     </div>
-    <div class="discription">
-        このサイトは、IQ2の言葉を生成するためのツールです。<br>
-        生成ボタンを押すと、ランダムな言葉が組み合わさった言葉が表示されます。<br>
-        <u>本サイトは個人制作の作品であり、既存の(言葉や文を生成する)類似作品との関連性や模倣の意図はありません。</u><br>
-        物によって、くどい言葉や、あまりうま味のない言葉が生成されることがありますので、
-        取り扱いに注意してください(あとコードが雑です。)
-        <br>
-        <br>
-        (自分のフォルダにダウンロードして使う場合)
-        <br>
-        言葉のリストに関しては、tempフォルダに、
-        <br>WordLib.txt,
-        <br>EndLib.txt,
-        <br>AdjectiveLib.txt
-        <br>が入っているフォルダがあります。そのファイルの中に、言葉のリストが入っています。
-        中身を変えることで、新しい言葉を増やしたり、消したりすることができます。
+    <div class="contents">
+        
+        <div class="LeftTab">
+            <div class="discription">
+                このサイトは、IQ2の言葉を生成するためのツールです。<br>
+                生成ボタンを押すと、ランダムな言葉が組み合わさった言葉が表示されます。<br>
+                <u>本サイトは個人制作の作品であり、既存の(言葉や文を生成する)類似作品との関連性や模倣の意図はありません。</u><br>
+                物によって、くどい言葉や、あまりうま味のない言葉が生成されることがありますので、
+                取り扱いに注意してください(あとコードが雑です。)
+                <br>
+                <br>
+                (自分のフォルダにダウンロードして使う場合)
+                <br>
+                言葉のリストに関しては、tempフォルダに、
+                <br>WordLib.txt,
+                <br>EndLib.txt,
+                <br>AdjectiveLib.txt
+                <br>が入っているフォルダがあります。そのファイルの中に、言葉のリストが入っています。
+                中身を変えることで、新しい言葉を増やしたり、消したりすることができます。
+            </div>
+        </div>
+        <div class="RightTab">
+            <div class="updateLog">
+                <p>アップデートログ</p>
+                <p id="UpdateLogs"></p>
+            </div>
+        </div>
     </div>
     
 </body>

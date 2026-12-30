@@ -4,12 +4,25 @@ body
     background-size: cover;  /* 中央配置 */
     background-repeat: no-repeat;
     background-color: #000000;
+    
     color: #ffffff;
+}
+
+.LeftTab
+{
+    width:60%;
+}
+.RightTab
+{
+    width:auto;
+
+    margin-left: auto;
 }
 
 .main
 {
-    margin: 0 auto;
+    margin: auto;
+    margin-bottom:10px ;
     width: 300px;
     height: 200px;
     background-color: #00000090;
@@ -19,7 +32,7 @@ body
 
 .title
 {
-    font-size: 24px;
+    font-size: clamp(5px, 4vw, 24px);
     font-weight: bold;
     margin-bottom: 20px;
     text-align: center;
@@ -50,18 +63,35 @@ body
     background-color: #00000080;
     color: #ffffff;
     border: 1px solid #ffffff;
-    font-size: 16px;
+    font-size: clamp(5px, 2.5vw, 16px);
     cursor: pointer;
     border-radius: 5px;
     width: 60%;
+    height: 26px;
 }
 .PostToX
 {
     background-color: #00000080;
     color: #ffffff;
     border: 1px solid #ffffff;
-    font-size: 16px;
+    font-size: clamp(5px, 2.5vw, 16px);
     cursor: pointer;
     border-radius: 5px;
     width: 38%;
+    height: 26px;
+}
+.contents
+{
+    display: flex;
+}
+.updateLog
+{
+    margin-left: 10px;
+    margin-right: 10px;
+
+    height: 400px;
+    background-color: #00000090;
+    border-radius: 5px;
+    
+    font-size: clamp(5px, 2.5vw, 12px);
 }
